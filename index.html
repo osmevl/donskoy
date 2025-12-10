@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d1a7daf93ad433ec64a6b9435741d796 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d1a7daf93ad433ec64a6b9435741d796" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d1a7daf93ad433ec64a6b9435741d796 = L.map(
+                "map_d1a7daf93ad433ec64a6b9435741d796",
+                {
+                    center: [55.71, 37.61],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_d1a7daf93ad433ec64a6b9435741d796);
+
+            
+
+        
+    
+            var tile_layer_4599d256e34fb75fd511b37b10abcac8 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4599d256e34fb75fd511b37b10abcac8.addTo(map_d1a7daf93ad433ec64a6b9435741d796);
+        
+    
+        function geo_json_ca9e2f1da001143349904171869d732a_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#FF0000", "fillColor": "#EE7330", "fillOpacity": 0, "weight": 2};
+            }
+        }
+
+        function geo_json_ca9e2f1da001143349904171869d732a_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_ca9e2f1da001143349904171869d732a = L.geoJson(null, {
+                onEachFeature: geo_json_ca9e2f1da001143349904171869d732a_onEachFeature,
+            
+                style: geo_json_ca9e2f1da001143349904171869d732a_styler,
+            ...{
+}
+        });
+
+        function geo_json_ca9e2f1da001143349904171869d732a_add (data) {
+            geo_json_ca9e2f1da001143349904171869d732a
+                .addData(data);
+        }
+            geo_json_ca9e2f1da001143349904171869d732a_add({"bbox": [37.5821396, 55.689086, 37.6288682, 55.721426599999994], "features": [{"bbox": [37.5821396, 55.689086, 37.6288682, 55.721426599999994], "geometry": {"coordinates": [[[[37.5821396, 55.710992499999996], [37.582267, 55.711034899999994], [37.5827864, 55.7112279], [37.5839253, 55.7110138], [37.5851014, 55.71123339999998], [37.585171, 55.71120410000001], [37.5852018, 55.7112269], [37.585232, 55.7112481], [37.5853472, 55.7111972], [37.5854288, 55.71116339999998], [37.5854794, 55.7111405], [37.585594, 55.711090999999996], [37.5883361, 55.713095899999985], [37.5882421, 55.7131353], [37.5878737, 55.7132951], [37.5879123, 55.7133267], [37.5884454, 55.71376279999999], [37.5879384, 55.71395309999999], [37.5889792, 55.7146754], [37.5891755, 55.7145791], [37.5892612, 55.71464519999999], [37.58934210000001, 55.71470909999999], [37.5894204, 55.71477019999999], [37.5892373, 55.7148545], [37.5899322, 55.715336699999995], [37.5904085, 55.7156775], [37.5905037, 55.7157456], [37.5906915, 55.71568659999999], [37.5917207, 55.7164483], [37.5919057, 55.7163791], [37.5926713, 55.71687060000001], [37.5925444, 55.71694779999999], [37.5925046, 55.716923400000006], [37.592419, 55.7169684], [37.5924592, 55.71699189999999], [37.5916661, 55.71745889999999], [37.5908118, 55.7177465], [37.5907951, 55.717873], [37.5914256, 55.7183392], [37.5914581, 55.71836470000001], [37.5921327, 55.71882779999999], [37.5922069, 55.719293], [37.5922285, 55.7194285], [37.592479, 55.7195612], [37.5927146, 55.719686], [37.5927473, 55.71967179999999], [37.5928184, 55.7196453], [37.5929726, 55.71957510000001], [37.5926185, 55.7194059], [37.5925649, 55.71914599999999], [37.5940838, 55.7183252], [37.59441170000001, 55.718539299999996], [37.5944729, 55.71857930000001], [37.595022, 55.718937799999985], [37.5957372, 55.719404700000005], [37.5957666, 55.7194239], [37.5958694, 55.7194985], [37.5968012, 55.72009309999999], [37.5968554, 55.720130299999994], [37.5972368, 55.7199632], [37.5974937, 55.7201418], [37.5981281, 55.71984669999999], [37.60031, 55.72130119999999], [37.6004261, 55.7212787], [37.600683, 55.7212122], [37.6014639, 55.721033899999995], [37.6015681, 55.72101490000001], [37.6023836, 55.7208503], [37.6034349, 55.720644699999994], [37.6051458, 55.720297499999994], [37.6052622, 55.7202755], [37.6053873, 55.7202515], [37.6066866, 55.7199946], [37.6070232, 55.7199351], [37.607511, 55.71984919999999], [37.6085199, 55.7196637], [37.60890620000001, 55.71959259999999], [37.608995, 55.719576700000005], [37.6092691, 55.719532599999994], [37.6093139, 55.71952610000001], [37.6093473, 55.71952129999998], [37.609654, 55.720302499999995], [37.6098889, 55.72089669999998], [37.6099925, 55.72116239999999], [37.61009570000001, 55.721426599999994], [37.610120200000004, 55.7214238], [37.6101834, 55.7214179], [37.6103739, 55.7213999], [37.6104382, 55.721394], [37.6104659, 55.7213915], [37.6108795, 55.7213536], [37.6111515, 55.72133089999999], [37.6116236, 55.721291499999985], [37.6119223, 55.7212635], [37.6121968, 55.7212378], [37.6141691, 55.72105270000001], [37.6142451, 55.721039100000006], [37.6143041, 55.72102549999999], [37.6143913, 55.72099910000001], [37.6144778, 55.72095639999999], [37.6148015, 55.72069129999999], [37.6149946, 55.7205473], [37.6154307, 55.7201997], [37.6154932, 55.7201499], [37.6155773, 55.72008289999999], [37.6153432, 55.72005839999999], [37.6147443, 55.71999639999999], [37.6144437, 55.7199655], [37.6143244, 55.719952899999996], [37.6141176, 55.7199314], [37.6137723, 55.7198955], [37.6137282, 55.719881], [37.6136802, 55.719847699999995], [37.613656, 55.719820600000006], [37.613644, 55.71979019999999], [37.6136419, 55.71952299999999], [37.6136374, 55.71933279999999], [37.6136343, 55.7191763], [37.613632, 55.718958799999996], [37.61363, 55.7188049], [37.613629200000005, 55.718723999999995], [37.6136206, 55.7183424], [37.6136243, 55.71798549999999], [37.6136247, 55.7179177], [37.6136237, 55.71779850000001], [37.6136206, 55.71759379999999], [37.6136203, 55.7170639], [37.6136202, 55.716788799999996], [37.6136187, 55.7167436], [37.6136171, 55.71665029999999], [37.6134748, 55.716652999999994], [37.6129477, 55.7166615], [37.6126604, 55.7166662], [37.6114691, 55.7166824], [37.6112104, 55.7166859], [37.6111482, 55.716687099999994], [37.6110975, 55.7166881], [37.6109524, 55.71668949999999], [37.6107721, 55.7166917], [37.6103546, 55.71669669999999], [37.6098788, 55.71670249999999], [37.6098308, 55.71670309999999], [37.6097766, 55.7167038], [37.6093011, 55.71670989999998], [37.6090593, 55.71671310000001], [37.608709, 55.7167178], [37.6086128, 55.7167204], [37.6085546, 55.716720999999986], [37.6082869, 55.7167305], [37.6082113, 55.716528399999994], [37.6078364, 55.715522299999996], [37.6074349, 55.714497099999996], [37.6070021, 55.71336809999999], [37.6066541, 55.71243549999999], [37.6064722, 55.7119012], [37.6061809, 55.7111463], [37.6061689, 55.7111083], [37.606156500000004, 55.711068899999994], [37.6061414, 55.71099370000001], [37.6061342, 55.710911599999996], [37.6061382, 55.71081869999999], [37.6061574, 55.7106674], [37.6061738, 55.71052419999999], [37.6061908, 55.710441599999996], [37.6062149, 55.7103254], [37.6062278, 55.71026299999999], [37.6063503, 55.709671299999975], [37.6063721, 55.7096145], [37.6064078, 55.709521699999996], [37.6067145, 55.70896110000001], [37.6071266, 55.7082862], [37.6071642, 55.70821639999999], [37.6071808, 55.70817099999999], [37.6071877, 55.7081521], [37.6072929, 55.7079323], [37.6074897, 55.707521299999996], [37.6078339, 55.707578999999996], [37.6081449, 55.7076311], [37.6082517, 55.70749729999999], [37.6085964, 55.7071573], [37.6091802, 55.7065117], [37.609985, 55.70571479999999], [37.6102549, 55.7054497], [37.6107968, 55.70494250000001], [37.61114, 55.70455719999999], [37.6113443, 55.704309], [37.611365, 55.704313], [37.6121704, 55.704484400000005], [37.6122453, 55.7044993], [37.6123054, 55.7045085], [37.6123745, 55.70451899999999], [37.6132707, 55.70463709999999], [37.6136495, 55.704687899999996], [37.6142234, 55.7047674], [37.614527, 55.7048107], [37.6158482, 55.704996699999995], [37.6159567, 55.705011599999985], [37.6160267, 55.705021599999995], [37.616356, 55.7050683], [37.6164602, 55.70508869999999], [37.6165277, 55.70511410000002], [37.6166397, 55.705176599999994], [37.6167426, 55.7052383], [37.6171211, 55.705451099999976], [37.6173181, 55.70552940000001], [37.618339, 55.70568019999999], [37.6202187, 55.705955599999996], [37.6209921, 55.7060521], [37.6227537, 55.7058053], [37.6246968, 55.7056235], [37.6273441, 55.705378399999994], [37.6285727, 55.7052553], [37.6285305, 55.70508079999999], [37.6281364, 55.703452399999996], [37.6281364, 55.7015493], [37.6281364, 55.699824899999996], [37.628308, 55.6939962], [37.6288682, 55.69174919999999], [37.6268082, 55.69149269999999], [37.6252927, 55.69126309999999], [37.6242613, 55.6911128], [37.6234478, 55.6909879], [37.6223648, 55.69083390000001], [37.6218603, 55.6907301], [37.6213595, 55.69063199999999], [37.6195928, 55.6902557], [37.6173395, 55.689803999999995], [37.6147965, 55.6893176], [37.6140291, 55.6892109], [37.6133144, 55.68914840000001], [37.6125916, 55.689104799999996], [37.6120201, 55.689093099999994], [37.6111802, 55.689086], [37.610424200000004, 55.68910819999999], [37.6095605, 55.6891626], [37.608888, 55.6892331], [37.6081155, 55.6893299], [37.6075147, 55.6894363], [37.6067594, 55.689586299999995], [37.6064195, 55.68965789999998], [37.6059926, 55.68977420000001], [37.6059697, 55.68977979999999], [37.6057607, 55.68983870000001], [37.6051457, 55.690011999999996], [37.6043733, 55.690283], [37.6037381, 55.69052489999999], [37.6037863, 55.690629799999996], [37.603272, 55.6908553], [37.6026056, 55.6912174], [37.6019757, 55.69153669999999], [37.601542200000004, 55.6915516], [37.6012404, 55.69175489999999], [37.600685, 55.692202400000006], [37.5999503, 55.692758799999986], [37.5995198, 55.693126099999986], [37.5991282, 55.6934459], [37.5988439, 55.6936938], [37.598404, 55.694070199999985], [37.59806, 55.694353099999994], [37.5974813, 55.6948291], [37.597028, 55.6952161], [37.5969259, 55.69532349999999], [37.5964835, 55.69578899999999], [37.5961214, 55.69613369999999], [37.5957781, 55.6965358], [37.5951934, 55.6972341], [37.5948393, 55.6976483], [37.5940052, 55.6986202], [37.5932273, 55.69949390000001], [37.5925729, 55.7002693], [37.589841, 55.70350599999998], [37.5884653, 55.705104999999996], [37.5878804, 55.70577320000001], [37.587705, 55.70595], [37.587621, 55.706068599999995], [37.5873424, 55.706326499999996], [37.5877268, 55.7065411], [37.5887529, 55.707121799999996], [37.5853646, 55.7088144], [37.584227, 55.7095136], [37.5834012, 55.7100423], [37.5821396, 55.710992499999996]]]], "type": "MultiPolygon"}, "id": "0", "properties": {"addr:country": null, "addr:region": null, "admin_level": "8", "alt_name": "\u043c\u0443\u043d\u0438\u0446\u0438\u043f\u0430\u043b\u044c\u043d\u044b\u0439 \u043e\u043a\u0440\u0443\u0433 \u0414\u043e\u043d\u0441\u043a\u043e\u0439", "boundary": "administrative", "contact:website": null, "denomination": null, "description": "\u0440\u0430\u0439\u043e\u043d \u2014 \u0430\u0434\u043c\u0438\u043d\u0438\u0441\u0442\u0440\u0430\u0442\u0438\u0432\u043d\u043e-\u0442\u0435\u0440\u0440\u0438\u0442\u043e\u0440\u0438\u0430\u043b\u044c\u043d\u0430\u044f \u0435\u0434\u0438\u043d\u0438\u0446\u0430; \u043c\u0443\u043d\u0438\u0446\u0438\u043f\u0430\u043b\u044c\u043d\u044b\u0439 \u043e\u043a\u0440\u0443\u0433 \u2014 \u0442\u0438\u043f \u043c\u0443\u043d\u0438\u0446\u0438\u043f\u0430\u043b\u044c\u043d\u043e\u0433\u043e \u043e\u0431\u0440\u0430\u0437\u043e\u0432\u0430\u043d\u0438\u044f (\u0441 1 \u0438\u044e\u043b\u044f 2012)", "fid": 1, "full_id": "r444908", "heritage": null, "name": "\u0414\u043e\u043d\u0441\u043a\u043e\u0439 \u0440\u0430\u0439\u043e\u043d", "name:ar": null, "name:be": "\u0414\u0430\u043d\u0441\u043a\u0456 \u0440\u0430\u0451\u043d", "name:ca": null, "name:de": null, "name:en": "Donskoy District", "name:es": null, "name:fr": null, "name:hr": null, "name:ru": "\u0414\u043e\u043d\u0441\u043a\u043e\u0439 \u0440\u0430\u0439\u043e\u043d", "name:uk": "\u0414\u043e\u043d\u0441\u044c\u043a\u0438\u0439 \u0440\u0430\u0439\u043e\u043d", "name:vi": null, "name:zh": null, "name:zh-Hans": null, "name:zh-Hant": null, "official_status": "ru:\u0432\u043d\u0443\u0442\u0440\u0438\u0433\u043e\u0440\u043e\u0434\u0441\u043a\u0430\u044f \u0442\u0435\u0440\u0440\u0438\u0442\u043e\u0440\u0438\u044f \u0433\u043e\u0440\u043e\u0434\u0430 \u0444\u0435\u0434\u0435\u0440\u0430\u043b\u044c\u043d\u043e\u0433\u043e \u0437\u043d\u0430\u0447\u0435\u043d\u0438\u044f", "osm_id": "444908", "osm_type": "relation", "protect_class": null, "ref": null, "religion": null, "religious_level": null, "source:geometry": null, "type": "boundary", "website": "https://donskoy.mos.ru", "wikidata": "Q2216653", "wikipedia": "ru:\u0414\u043e\u043d\u0441\u043a\u043e\u0439 \u0440\u0430\u0439\u043e\u043d (\u041c\u043e\u0441\u043a\u0432\u0430)"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_ca9e2f1da001143349904171869d732a.addTo(map_d1a7daf93ad433ec64a6b9435741d796);
+        
+    
+            var feature_group_e60fda1cf80597dfe8c1c0b8fffe2562 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_e9d0fd2e69415f70e5323bbf01641870 = L.circleMarker(
+                [55.71725729127123, 37.611589212710875],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_f516e4b707ea88c9878bdbf51d67de65 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_340581ac0df61aef0170f9bdd3949402 = $(`<div id="html_340581ac0df61aef0170f9bdd3949402" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>Шуховская башня</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkTMx" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>Это феноменальная экономия металла благодаря её уникальной гиперболоидной сетчатой конструкции! Изначально башня планировалась выше Эйфелевой (350 м против 300 м), но при этом должна была весить почти в четыре раза меньше (около 2200 тонн против 7300 тонн). В итоге построили башню высотой 160 м, которая весит всего 240 тонн, что немногим больше, чем один Царь-колокол. Конструктор: Владимир Шухов</td></tr></table></div>`)[0];
+                popup_f516e4b707ea88c9878bdbf51d67de65.setContent(html_340581ac0df61aef0170f9bdd3949402);
+            
+        
+
+        circle_marker_e9d0fd2e69415f70e5323bbf01641870.bindPopup(popup_f516e4b707ea88c9878bdbf51d67de65)
+        ;
+
+        
+    
+    
+            circle_marker_e9d0fd2e69415f70e5323bbf01641870.bindTooltip(
+                `<div>
+                     <b>Шуховская башня</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0ef32933863433095628bb9ecdcdc485 = L.circleMarker(
+                [55.71538182738827, 37.60695614016807],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_085e08dcc6315daa4a2925f3d89b8cf3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_271f2844b7afc4983e1055b8415a6b11 = $(`<div id="html_271f2844b7afc4983e1055b8415a6b11" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>Киноколледж №40 "Московская международная киношкола"</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkTfo" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>Киноколледж (который раньше назывался Московская международная киношкола) был основан в 1991 году и готовит специалистов сразу по нескольким направлениям: режиссура, операторское мастерство, звукорежиссура, монтаж, анимация и актёрское искусство. Среди выпускников Киноколледжа №40 числятся такие имена, как: Евгений Цыганов, Юрий Колокольников, Иван Янковский и Елизавета Янковская, Анна Савранская</td></tr></table></div>`)[0];
+                popup_085e08dcc6315daa4a2925f3d89b8cf3.setContent(html_271f2844b7afc4983e1055b8415a6b11);
+            
+        
+
+        circle_marker_0ef32933863433095628bb9ecdcdc485.bindPopup(popup_085e08dcc6315daa4a2925f3d89b8cf3)
+        ;
+
+        
+    
+    
+            circle_marker_0ef32933863433095628bb9ecdcdc485.bindTooltip(
+                `<div>
+                     <b>Киноколледж №40 "Московская международная киношкола"</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e964104167ed7694b878c719dac7f171 = L.circleMarker(
+                [55.71452141366838, 37.60206876348472],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_679fd5d3f0a0273dd1bf70fc85a5bcf9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c8bda229f1b26e339e2c9adda4c8913a = $(`<div id="html_c8bda229f1b26e339e2c9adda4c8913a" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>Донской монастырь</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkTtV" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>В отличие от многих других обителей, где старые захоронения были утрачены, некрополь Донского монастыря сохранил сотни уникальных надгробий — настоящих произведений искусства: от белокаменных плит и барочных саркофагов до часовен и скульптурных композиций. Донской монастырь — единственное место во всей Русской Православной Церкви, где до сих пор действует мироваренная печь, и где традиционно варят святое миро — благовонное масло, используемое в таинствах.</td></tr></table></div>`)[0];
+                popup_679fd5d3f0a0273dd1bf70fc85a5bcf9.setContent(html_c8bda229f1b26e339e2c9adda4c8913a);
+            
+        
+
+        circle_marker_e964104167ed7694b878c719dac7f171.bindPopup(popup_679fd5d3f0a0273dd1bf70fc85a5bcf9)
+        ;
+
+        
+    
+    
+            circle_marker_e964104167ed7694b878c719dac7f171.bindTooltip(
+                `<div>
+                     <b>Донской монастырь</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3d8785f8bd6ec346d3c35ad751024ab7 = L.circleMarker(
+                [55.71218028339892, 37.60283374484227],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_18a6d06d4f9adf8b04ba5ae6a2578c02 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_67cfaf7742e4190f4df17c922f6066dc = $(`<div id="html_67cfaf7742e4190f4df17c922f6066dc" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>Храм преподобного Серафима Саровского и Анны Кашинской</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkTtV" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>Храм был освящён в 1914 году. Он был первым в Москве, посвящённым преподобному Серафиму Саровскому, канонизированному в 1903 году. Нижний храм-усыпальница был посвящён святой Анне Кашинской. Уже в 1927 году (всего через 13 лет после освящения) большевики демонтировали шатровый верх и внутреннее убранство, кардинально перестроили здание в стиле конструктивизма и разместили в нём Первый Московский крематорий (в народе "Печь Люцифера"). Крематорий действовал до 1982 года. Сейчас храм действует.</td></tr></table></div>`)[0];
+                popup_18a6d06d4f9adf8b04ba5ae6a2578c02.setContent(html_67cfaf7742e4190f4df17c922f6066dc);
+            
+        
+
+        circle_marker_3d8785f8bd6ec346d3c35ad751024ab7.bindPopup(popup_18a6d06d4f9adf8b04ba5ae6a2578c02)
+        ;
+
+        
+    
+    
+            circle_marker_3d8785f8bd6ec346d3c35ad751024ab7.bindTooltip(
+                `<div>
+                     <b>Храм преподобного Серафима Саровского и Анны Кашинской</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_adc0d9e57f841ec45db592118b4cbb23 = L.circleMarker(
+                [55.71132101099788, 37.59641376509633],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_331ba6529adba4334aac19670b68c280 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_238fa55e2ca6a8130e22fc6cdccf3833 = $(`<div id="html_238fa55e2ca6a8130e22fc6cdccf3833" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>Дом-коммуна архитектора Николаева</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkUR7" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>Этот дом — один из наиболее радикальных и чистых примеров архитектуры конструктивизма в мире, воплотивший утопические идеи обобществления быта. Дом предназначался для 2000 студентов Текстильного института. В длинном спальном корпусе были предусмотрены крошечные спальные кабины (около 6 кв. м). Весь быт был строго регламентирован и организован по принципу "конвейера", так как перед автором стояла задача создания «дома — машины для жилья»</td></tr></table></div>`)[0];
+                popup_331ba6529adba4334aac19670b68c280.setContent(html_238fa55e2ca6a8130e22fc6cdccf3833);
+            
+        
+
+        circle_marker_adc0d9e57f841ec45db592118b4cbb23.bindPopup(popup_331ba6529adba4334aac19670b68c280)
+        ;
+
+        
+    
+    
+            circle_marker_adc0d9e57f841ec45db592118b4cbb23.bindTooltip(
+                `<div>
+                     <b>Дом-коммуна архитектора Николаева</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3502b5b05d5f4f6ca5f387588952fdf0 = L.circleMarker(
+                [55.70963730975992, 37.59506704930284],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_1a7f48b1262a24a44685d1c44b2e3d06 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4713568c7c736c49a1ae5add0ce9c8ef = $(`<div id="html_4713568c7c736c49a1ae5add0ce9c8ef" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>Концертный клуб Base</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkUmu" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>Огромное помещение, которое сейчас вмещает до 3000 человек на концертах, раньше было промышленным цехом этого завода. Индустриальная архитектура и высокие потолки, которые сейчас создают уникальную акустику и атмосферу лофта, являются прямым наследием его фабричного прошлого.</td></tr></table></div>`)[0];
+                popup_1a7f48b1262a24a44685d1c44b2e3d06.setContent(html_4713568c7c736c49a1ae5add0ce9c8ef);
+            
+        
+
+        circle_marker_3502b5b05d5f4f6ca5f387588952fdf0.bindPopup(popup_1a7f48b1262a24a44685d1c44b2e3d06)
+        ;
+
+        
+    
+    
+            circle_marker_3502b5b05d5f4f6ca5f387588952fdf0.bindTooltip(
+                `<div>
+                     <b>Концертный клуб Base</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ac10f9b1f299650955418efdba0a8b77 = L.circleMarker(
+                [55.707209526163595, 37.591547814283075],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_8e88e5a30409fb4d73a073bb6881e119 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2e7ae14e966be1b3c8f2590df5d0056c = $(`<div id="html_2e7ae14e966be1b3c8f2590df5d0056c" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>ТРЦ "Гагаринский"</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkUyp" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>ТРЦ был построен на территории, которая ранее принадлежала Московскому станкостроительному заводу имени Серго Орджоникидзе — крупному предприятию, основанному в 1930-х годах и выпускавшему станки, в том числе и с числовым программным управлением (ЧПУ). Открытие ТРЦ в 2010 году стало символом перепрофилирования московских промышленных зон.</td></tr></table></div>`)[0];
+                popup_8e88e5a30409fb4d73a073bb6881e119.setContent(html_2e7ae14e966be1b3c8f2590df5d0056c);
+            
+        
+
+        circle_marker_ac10f9b1f299650955418efdba0a8b77.bindPopup(popup_8e88e5a30409fb4d73a073bb6881e119)
+        ;
+
+        
+    
+    
+            circle_marker_ac10f9b1f299650955418efdba0a8b77.bindTooltip(
+                `<div>
+                     <b>ТРЦ "Гагаринский"</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c4c2f583b2cbc0263fcfb62e78e1d72c = L.circleMarker(
+                [55.70368669091855, 37.60895683380863],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_23bcb7a0cf66d81832868976bf146689 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6a0501d4b0361f432e4247f90f114b95 = $(`<div id="html_6a0501d4b0361f432e4247f90f114b95" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>Даниловское кладбище</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkVAN" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>До революции Даниловское кладбище считалось преимущественно купеческим некрополем, поскольку оно находилось рядом с купеческим Замоскворечьем. Здесь располагались, например, семейные захоронения знаменитых московских династий, в том числе Третьяковых (основателей Третьяковской галереи) и Боткиных (их прах позже был перенесен на Новодевичье кладбище, но мемориальные комплексы сохранены).</td></tr></table></div>`)[0];
+                popup_23bcb7a0cf66d81832868976bf146689.setContent(html_6a0501d4b0361f432e4247f90f114b95);
+            
+        
+
+        circle_marker_c4c2f583b2cbc0263fcfb62e78e1d72c.bindPopup(popup_23bcb7a0cf66d81832868976bf146689)
+        ;
+
+        
+    
+    
+            circle_marker_c4c2f583b2cbc0263fcfb62e78e1d72c.bindTooltip(
+                `<div>
+                     <b>Даниловское кладбище</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4534474695ba384c228df4580f1451ee = L.circleMarker(
+                [55.704841172921476, 37.60236997894007],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_908dc2ffb2852e8f73a4e67907a2ad07 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f51278149f5e01f2681ea94ed7d1030c = $(`<div id="html_f51278149f5e01f2681ea94ed7d1030c" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>Даниловское мусульманское кладбище</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkVAN" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>Это кладбище было единственным официальным мусульманским кладбищем Москвы на протяжении почти двух столетий (до 1956 года). Кладбище было основано в 1771 году, как и многие другие в Москве, по указу императрицы Екатерины II после страшной эпидемии чумы. При его создании сразу выделили отдельный участок для мусульман — в то время в основном это были московские татары (купцы и ремесленники).</td></tr></table></div>`)[0];
+                popup_908dc2ffb2852e8f73a4e67907a2ad07.setContent(html_f51278149f5e01f2681ea94ed7d1030c);
+            
+        
+
+        circle_marker_4534474695ba384c228df4580f1451ee.bindPopup(popup_908dc2ffb2852e8f73a4e67907a2ad07)
+        ;
+
+        
+    
+    
+            circle_marker_4534474695ba384c228df4580f1451ee.bindTooltip(
+                `<div>
+                     <b>Даниловское мусульманское кладбище</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ef4e0f1638aa727e4c413d2ba6387cee = L.circleMarker(
+                [55.69822599113505, 37.6045309896869],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_d18b8d0fae832ff9c6c2b44bc2223b61 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4fe16d97151e71fdebe6422e0cc35f2a = $(`<div id="html_4fe16d97151e71fdebe6422e0cc35f2a" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>Психиатрическая клиническая больница № 1 имени Н. А. Алексеева</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkVPQ" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>С момента открытия в 1894 году (тогда ещё как Алексеевская больница) в клинике был установлен принципиально новый для того времени гуманный подход к лечению. Основными принципами лечения стали доброжелательное отношение, уютная атмосфера, трудовая терапия (были свои мастерские, оранжереи) и занятость пациентов развлечениями (бильярды, шахматы, танцевальные вечера). Больница создавалась как образец передовой психиатрии. В народе также известна как: "Кащенко", "Канатчикова дача".</td></tr></table></div>`)[0];
+                popup_d18b8d0fae832ff9c6c2b44bc2223b61.setContent(html_4fe16d97151e71fdebe6422e0cc35f2a);
+            
+        
+
+        circle_marker_ef4e0f1638aa727e4c413d2ba6387cee.bindPopup(popup_d18b8d0fae832ff9c6c2b44bc2223b61)
+        ;
+
+        
+    
+    
+            circle_marker_ef4e0f1638aa727e4c413d2ba6387cee.bindTooltip(
+                `<div>
+                     <b>Психиатрическая клиническая больница № 1 имени Н. А. Алексеева</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5527f7690889dc739f0b953a0563c249 = L.circleMarker(
+                [55.70331577466277, 37.6229756123652],
+                {"bubblingMouseEvents": true, "color": "#7B1A6B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7B1A6B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_e60fda1cf80597dfe8c1c0b8fffe2562);
+        
+    
+        var popup_8f4f050d29d9260b4ef6b5f5cc88a186 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c13268d21cf207c7c702d2e66587ba50 = $(`<div id="html_c13268d21cf207c7c702d2e66587ba50" style="width: 100.0%; height: 100.0%;"><table style='width:100%'><tr><td><b>Наименование</b></td><td>Скульптура "Похищение Европы"</td></tr><tr><td><b>Вики</b></td><td><a href="https://clck.ru/3QkVda" target="_blank">Перейти</a></td></tr><tr><td><b>Справка</b></td><td>Скульптура, расположенная у бизнес-центра "W Plaza" (Варшавское шоссе, д. 1, стр. 6) — это увеличенная копия работы знаменитого колумбийского скульптора Фернандо Ботеро. Ботеро известен во всём мире своим уникальным стилем, который называется "ботеризм". Он изображает все фигуры — людей и животных — в гротескно пышном, округлом, объёмном виде, что придаёт им одновременно юмористический и монументальный вид.</td></tr></table></div>`)[0];
+                popup_8f4f050d29d9260b4ef6b5f5cc88a186.setContent(html_c13268d21cf207c7c702d2e66587ba50);
+            
+        
+
+        circle_marker_5527f7690889dc739f0b953a0563c249.bindPopup(popup_8f4f050d29d9260b4ef6b5f5cc88a186)
+        ;
+
+        
+    
+    
+            circle_marker_5527f7690889dc739f0b953a0563c249.bindTooltip(
+                `<div>
+                     <b>Скульптура "Похищение Европы"</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_e60fda1cf80597dfe8c1c0b8fffe2562.addTo(map_d1a7daf93ad433ec64a6b9435741d796);
+        
+    
+            var layer_control_e66b78b19832a6a6eaa134a3e79dc386_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_4599d256e34fb75fd511b37b10abcac8,
+                },
+                overlays :  {
+                    "\u0413\u0440\u0430\u043d\u0438\u0446\u044b \u0414\u043e\u043d\u0441\u043a\u043e\u0433\u043e \u0440\u0430\u0439\u043e\u043d\u0430" : geo_json_ca9e2f1da001143349904171869d732a,
+                    "\u0417\u043d\u0430\u0447\u0438\u043c\u044b\u0435 \u043c\u0435\u0441\u0442\u0430 \u0414\u043e\u043d\u0441\u043a\u043e\u0433\u043e \u0440\u0430\u0439\u043e\u043d\u0430" : feature_group_e60fda1cf80597dfe8c1c0b8fffe2562,
+                },
+            };
+            let layer_control_e66b78b19832a6a6eaa134a3e79dc386 = L.control.layers(
+                layer_control_e66b78b19832a6a6eaa134a3e79dc386_layers.base_layers,
+                layer_control_e66b78b19832a6a6eaa134a3e79dc386_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_d1a7daf93ad433ec64a6b9435741d796);
+
+        
+    
+            tile_layer_4599d256e34fb75fd511b37b10abcac8.addTo(map_d1a7daf93ad433ec64a6b9435741d796);
+        
+    
+            geo_json_ca9e2f1da001143349904171869d732a.addTo(map_d1a7daf93ad433ec64a6b9435741d796);
+        
+    
+            feature_group_e60fda1cf80597dfe8c1c0b8fffe2562.addTo(map_d1a7daf93ad433ec64a6b9435741d796);
+        
+</script>
+</html>
